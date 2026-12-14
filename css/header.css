@@ -1,0 +1,73 @@
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 30px 40px;
+}
+
+.header > #left{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.header > #right{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header > #left >nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.header > #left >nav > a{
+    text-decoration: none;
+    color: black;
+}
+
+
+
+
+#icon {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+#icon > img {
+    width: 40px;
+}
+
+#right{
+     display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.rounded-button {
+
+    height: 40px;
+    width: 40px;
+    background-color: #262626;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.rounded-button > img{
+    height: 40%;
+    width: 40%;
+}
+
+#right > button:nth-child(2) > img{
+    filter: invert(1);
+}

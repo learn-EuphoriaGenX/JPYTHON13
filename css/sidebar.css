@@ -1,0 +1,41 @@
+#filters {
+    width: 20vw;
+    height: 100vh;
+    /* background-color: #c47575; */
+    padding: 20px 20px;
+}
+
+.filter-text {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+#size-container {
+
+    padding-top: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px dashed #ACACAC;
+}
+
+.size-text {
+    font-size: 15px;
+    font-weight: 400;
+    padding-bottom: 6px;
+
+}
+
+.size-buttons {
+    display: flex;
+    align-items: center;
+    /* justify-content: space-between; */
+    gap: 4px;
+}
+
+.size-buttons>button {
+    border:1px solid #ACACAC;
+    height: 30px;
+    width: 30px;
+    text-align: center; 
+
+
+}

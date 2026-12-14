@@ -1,0 +1,69 @@
+/* =================================
+   BEATRICE DECK FONT FAMILY
+================================= */
+
+@font-face {
+    font-family: 'Beatrice Deck';
+    src: url('../assets/fonts/BeatriceDeckTRIAL-Bold-BF64829e8e9ca08.otf') format('truetype');
+    font-weight: 100;
+}
+
+@font-face {
+    font-family: 'Beatrice Deck';
+    src: url('../assets/fonts/BeatriceDeckTRIAL-Light-BF64829e9192d32.ttf') format('truetype');
+    font-weight: 300;
+}
+
+@font-face {
+    font-family: 'Beatrice Deck';
+    src: url('../assets/fonts/BeatriceDeckTRIAL-Regular-BF64829e9182459.ttf') format('truetype');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Beatrice Deck';
+    src: url('../assets/fonts/BeatriceDeckTRIAL-Medium-BF64829e9193070.ttf') format('truetype');
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: 'Beatrice Deck';
+    src: url('../assets/fonts/BeatriceDeckTRIAL-Semibold-BF64829e917c775.ttf') format('truetype');
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: 'Beatrice Deck';
+    src: url('../assets/fonts/BeatriceDeckTRIAL-Bold-BF64829e916f5e9.ttf') format('truetype');
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: 'Beatrice Deck';
+    src: url('../assets/fonts/BeatriceDeckTRIAL-Extrabold-BF64829e919604b.ttf') format('truetype');
+    font-weight: 800;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Beatrice Deck', sans-serif;
+}
+
+body {
+
+    background-color: #f5f5f5;
+
+    background-image:
+        radial-gradient(circle at 21% 31%, rgba(0, 0, 0, 0.035) 1px, transparent 2px),
+        radial-gradient(circle at 72% 66%, rgba(0, 0, 0, 0.025) 1px, transparent 2px),
+        radial-gradient(circle at 35% 81%, rgba(0, 0, 0, 0.03) 1px, transparent 2px),
+        radial-gradient(circle at 89% 11%, rgba(0, 0, 0, 0.025) 1px, transparent 2px);
+
+    background-size:
+        13px 17px,
+        19px 23px,
+        17px 13px,
+        23px 19px;
+}
